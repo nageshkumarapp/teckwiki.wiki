@@ -1,4 +1,4 @@
-Hitachi Data Systems VP and CTO Hubert Yoshida: Indian culture is full of innovation; it is a very exciting market
+# Hitachi Data Systems VP and CTO Hubert Yoshida: Indian culture is full of innovation; it is a very exciting market
 
 India is going to be a very exciting market, says Hubert Yoshida, vice-president and chief technology officer, Hitachi Data Systems. “There is a lot of opportunity to improve the existing core infrastructure, hence there is growing focus on Digital India, smart cities and numerous e-governance projects,” he says. Yoshida is responsible for defining the technical direction of Hitachi Data Systems. Currently, he leads the company’s effort to help customers address data life cycle requirements and resolve compliance, governance and operational risk issues. On a recent visit to India, he spoke to Sudhir Chowdhary on the need for digital transformation and its impact on business outcomes. Excerpts:
 
